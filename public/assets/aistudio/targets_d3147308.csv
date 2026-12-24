@@ -1,0 +1,58 @@
+company,country,category,ind_sponsor_nl_register_2026-12-01,hiring_signal_seen,priority_1_top,note
+Booking.com,NL,travel platform / product,Y: Booking.com B.V.,EJIN listing 2026-11-30,1,very international; role I said no relocation assistance
+Manychat,NL,SaaS (AI automation),Y: Manychat NL B.V.,EJIN listing 2026-12-09,1,JD states relocation support for family
+Polarsteps,NL,consumer app,Y: Polarsteps,EJIN listing 2026-12-03,1,salary 85-100k incl. holiday; first in-house security engineer
+DataSnipper,NL,SaaS (fintech/audit AI),Y: DataSnipper B.V.,EJIN listing 2026-11-27,1,AI + AppSec role
+Adyen,NL,payments,Y: Adyen N.V.,,2,Greenhouse board checked 2026-12-23: no security engineering role open
+Mollie,NL,payments,Y: Mollie B.V.,,2,
+Backbase,NL,banking software,Y: Backbase B.V.,,2,CISO role only in EJIN sample
+ING,NL,bank,Y: ING Bank N.V.,EJIN listing 2026-12-16,2,expect integrity/sanctions screening
+Prosus,NL,investment / tech,Y: Prosus N.V.,EJIN listing 2026-11-13,3,
+Picnic,NL,e-commerce,Y: Picnic International B.V.,,2,
+bunq,NL,fintech bank,Y: bunq B.V.,EJIN listing 2026-11-06,3,Head of Security open
+SBM Offshore,NL,offshore energy,Y: SBM Offshore Amsterdam B.V.,EJIN listing 2026-11-30,2,
+Irdeto,NL,security vendor,Y: Irdeto B.V.,,3,
+Eneve,NL,SaaS,Y: Eneve Netherlands B.V.,,3,
+TomTom,NL,maps / telematics,Y: TomTom Global Content B.V.,,3,
+ASML,NL,semiconductors,Y: ASML Holding N.V.,EJIN listing 2026-12-16,4,VOG + export control: low feasibility for Iranian nationals; apply only knowingly
+Philips,NL,health tech,Y: Koninklijke Philips N.V.,,3,VOG likely for security roles
+Elastic,NL/remote,security & observability vendor,Y: elasticsearch B.V.,Greenhouse checked 2026-12-23,2,Amsterdam HQ; monitor for EMEA security engineering roles
+GitLab,NL/remote,devsecops platform,Y: GitLab B.V.,Greenhouse checked 2026-12-23,2,remote roles currently listed for PL/IN/US/CA only
+Grafana Labs,NL/remote,observability vendor,Y: Grafana Labs Netherlands B.V.,Greenhouse: AI Staff AppSec (DE remote),3,Dutch sponsor entity exists
+JetBrains,NL/remote,developer tools,Y: JetBrains Expo B.V.,,3,Amsterdam office; sponsor entity exists
+DuckDuckGo,NL/remote,privacy vendor,Y: DuckDuckGoose B.V.,,3,sponsor entity DuckDuckGoose B.V.
+Personio,DE,HR software,Y: Personio SE & Co. KG,,2,German roles English-friendly; NL branch registered
+Bonial (Axel Springer),DE,retail media,N (not found),EJIG listing 2026-12-16,1,JD states visa sponsorship
+Moss,DE,fintech,Y: GetMoss NL B.V.,EJIG listing 2026-12-16,1,NL sponsor entity GetMoss NL B.V.
+1GLOBAL,DE/NL,telecom / eSIM,Y: 1GLOBAL Group B.V.,EJIG listing 2026-12-01,1,HQ in NL; sponsor entity
+Enpal,DE,energy / solar,N (not found),EJIG listing 2026-12-16,1,
+SoSafe,DE,security awareness vendor,Y: SoSafe B.V.,EJIG listing 2026-12-18,1,NL sponsor entity SoSafe B.V.
+Nect,DE,identity / trust services,n/a (Germany),EJIG listing 2026-12-09,2,
+Zalando,DE,e-commerce,Y: Zalando Logistics Operations Netherlands B.V.,EJIG listing 2026-11-19,2,relocation assistance subject to agreement
+Delivery Hero,DE,delivery platform,N (not found),EJIG listing 2026-12-11,3,relocation hub in JD
+N26,DE,fintech bank,N (not found),,2,JD sample: relocation package with visa support
+Spryker,DE,e-commerce software,N (not found),EJIG listing 2026-12-19,3,AWS + Terraform heavy
+Taxfix,DE,fintech,N (not found),EJIG listing 2026-12-09,4,requires AI/ML security experience
+Malwarebytes,DE/remote,security vendor,N (not found),EJIG listing 2026-10-16,3,70-87k EUR
+Celonis,DE,process mining,Y: Celonis B.V.,,3,
+SAP,DE,enterprise software,Y: SAP Nederland B.V.,,2,large international hiring; roles often need German
+Siemens,DE,industrial tech,Y: Siemens Nederland N.V.,,3,German usually needed
+Bosch,DE,industrial tech,Y: Robert Bosch B.V.,,3,German usually needed
+Allianz Technology,DE,insurance IT,Y: Allianz Technology SE,,3,"English-friendly, large international hiring"
+Deutsche Telekom / T-Sytems,DE,telecom,Y: Deutsche Telekom Global Business Solutions Nederland B.V.,,4,German + security clearance typically required
+Deloitte (cyber),NL/DE,consultancy,Y: Deloitte Accountancy & Advies B.V.,,3,
+KPMG (cyber),NL/DE,consultancy,Y: KPMG Staffing & Facility Services B.V.,,3,
+EY (cyber),NL/DE,consultancy,Y: Ernst & Young Accountants LLP,,3,
+PwC (cyber),NL/DE,consultancy,Y: PricewaterhouseCoopers Accountants N.V.,,3,
+Accenture (security),NL/DE,consultancy,Y: Accenture B.V.,,3,
+Capgemini (security),NL/DE,consultancy,Y: Capgemini Nederland B.V.,,3,
+Fox-IT (NCC Group),NL,security services,Y: Fox-IT,,3,dutch language often needed; security screening
+Secura (Sopra Sterla),NL,security services,N (not found),,4,
+Computest,NL,security testing,Y: Computest Consultancy B.V.,,3,
+Thales NL,NL,defence,Y: Thales Nederland,,5,security clearance: not realistic
+Airbus NL,NL,defence / aerospace,Y: Airbus Netherlands B.V.,,5,clearance/export control: not realistic
+Lockheed Martin,NL,defence,Y: Lockheed Martin Global Inc.,,5,not realistic
+Mozilla,NL/remote,browser vendor,N (not found),EJIN listing 2026-12-02,4,not in IND register: no sponsorship route
+GoDutch,NL,fintech,N (not found),EJIN listing 2026-10-20,4,not in IND register
+Schubergphilis,NL,cloud services,N (not found),EJIN listing 2026-11-11,4,not in IND register
+Wypoon Technologies,NL,IT staffing,Y: Wypoon Technologies B.V.,EJIN listings,5,visa support advertised; employer quality not vetted

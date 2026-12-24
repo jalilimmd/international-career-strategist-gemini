@@ -1,0 +1,2 @@
+application_id,date_applied,opportunity_id,company,title,country,track,resume_version,how_applied,outreach_contact,status,response_date,next_action,next_action_date,notes
+EXAMPLE,2026-12-24,DE-01,Bonial,Security Engineer - DevSecOps,DE,DevSecOps,v12,company ATS,,Applied,,,,"Add follow-up on 2027-01-04 if no reply"
